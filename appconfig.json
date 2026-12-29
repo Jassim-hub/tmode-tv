@@ -1,0 +1,6 @@
+{
+  "trailer_mode": {
+    "enabled": false,
+    "app_version": "*"
+  }
+}
